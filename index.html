@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiranex Internship Dashboard - Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="login-card" aria-label="Sign in to Thiranex internship dashboard">
+      <div class="brand-badge">
+        <span class="brand-text">Thiranex</span>
+      </div>
+
+      <h1 class="title">Welcome Back</h1>
+      <p class="subtitle">Sign in to your Thiranex internship dashboard</p>
+
+      <div id="alertBox" class="alert-box hidden" role="alert">
+        Account not found. Verify your details.
+      </div>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="email" class="form-label">Email Address</label>
+          <div class="input-wrapper">
+            <span class="input-icon" aria-hidden="true">✉</span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              placeholder="Enter your email address"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="credential" class="form-label">Mobile Number / Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon" aria-hidden="true">📞</span>
+            <input
+              type="text"
+              id="credential"
+              name="credential"
+              class="form-input"
+              placeholder="Enter mobile number or password"
+              required
+            />
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          Continue to Dashboard <span aria-hidden="true">→</span>
+        </button>
+      </form>
+
+      <p class="register-text">
+        New here? <a href="#register" id="registerLink">Go to thiranex.in to register</a>
+      </p>
+
+      <footer class="footer-note">
+        System developed and maintained by Team Emogi (emogi.in)
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
